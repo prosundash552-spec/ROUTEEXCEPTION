@@ -1,0 +1,6 @@
+
+shipment_id,event_time,event,status
+RX-2049,2026-12-07 16:10,Shipment picked up,In transit
+RX-2049,2026-12-07 17:25,Arrived at delivery hub,In transit
+RX-2049,2026-12-07 18:10,Out for delivery,Out for delivery
+RX-2049,2026-12-07 18:42,Marked delivered,Delivered

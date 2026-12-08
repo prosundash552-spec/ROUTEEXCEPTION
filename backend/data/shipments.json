@@ -1,0 +1,42 @@
+[
+  {
+    "shipmentId": "RX-2048",
+    "status": "Delivered",
+    "deliveredAt": "6:42 PM",
+    "customerMessage": "I have not received my parcel.",
+    "driverNote": "Customer was unavailable, so I left the parcel with security.",
+    "photoNote": "Photo appears to show a gate. The correct delivery location has not been verified.",
+    "events": [
+      {
+        "time": "4:10 PM",
+        "event": "Shipment out for delivery"
+      },
+      {
+        "time": "5:25 PM",
+        "event": "Driver attempted delivery"
+      },
+      {
+        "time": "6:42 PM",
+        "event": "Marked delivered"
+      }
+    ],
+    "evidence": [
+      {
+        "type": "delivery_photo",
+        "filename": "7e082484-ce33-4105-9bbf-0148ae6caf6d.jpg",
+        "originalName": "PmjKP3UH3ZHKq3ym_OUUqfNVZyla2c5LYMA39RIDs6stIPVS2WOcPO1sxtc0oFa_SDHAAJztDrQvrMPjcYYWREdYjuq8bTkNrdPrakfpyP5KX5wWm01-vuLJuoMZxUwqpRyNuMgSbYpk3Ncd5oX8rVTDfkDw5yTLvmJvG9nQUXKwQChYT2g-aTB92jLr3-MX.jpeg",
+        "mimeType": "image/jpeg",
+        "uploadedAt": "2026-12-07T21:30:49.852Z"
+      }
+    ]
+  },
+  {
+    "shipmentId": "RX-2049",
+    "status": "In transit",
+    "customerMessage": "My shipment is marked as delivered, but I have not received the parcel. I checked my entrance and security desk, but it is not there.",
+    "driverNote": "Customer was unavailable. Parcel was left with the building security desk. Delivery was marked completed.",
+    "photoNote": "",
+    "events": [],
+    "createdAt": "2026-12-07T20:56:23.871Z"
+  }
+]

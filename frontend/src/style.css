@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#e8eef8;font-family:Inter,Segoe UI,Arial,sans-serif}.page{max-width:1100px;margin:auto;padding:42px 24px}header{margin-bottom:30px}.eyebrow{color:#69d5c4;font-size:12px;letter-spacing:2px;font-weight:700}h1{font-size:38px;letter-spacing:1px;margin:10px 0}h1 span{color:#69d5c4}header p,.hint,footer{color:#9eacc1}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:#141f31;border:1px solid #26364c;border-radius:16px;padding:22px;margin-bottom:18px}h2{font-size:19px;margin:0 0 18px}h3{font-size:14px;color:#69d5c4;margin-top:22px}.shipment{display:flex;justify-content:space-between;align-items:center;gap:12px}.shipment small{display:block;color:#9eacc1;font-size:10px;margin-bottom:5px}.shipment strong{font-size:18px}.status,.priority{font-size:12px;border-radius:20px;padding:7px 11px;background:#263b36;color:#8ce2c5}.priority{background:#493522;color:#ffc17b}.timeline{list-style:none;padding:0;margin:22px 0}.timeline li{border-left:2px solid #426b70;padding:0 0 17px 16px;display:flex;gap:18px;font-size:13px}.timeline b{min-width:65px;color:#69d5c4}.timeline span{color:#c4cfdd}p{line-height:1.6;color:#c4cfdd;font-size:14px}label{display:block;margin-bottom:8px;color:#9eacc1;font-size:13px}textarea{width:100%;min-height:120px;background:#0b1422;border:1px solid #34465e;border-radius:10px;color:#fff;padding:13px;font:inherit;resize:vertical}button{margin-top:14px;background:#69d5c4;color:#08201d;border:0;border-radius:9px;padding:12px 18px;font-weight:800;cursor:pointer}button:disabled{opacity:.6}.hint{font-size:12px;margin-top:14px}.result ul{padding-left:20px;color:#c4cfdd;line-height:1.8;font-size:14px}blockquote{border-left:3px solid #69d5c4;margin:0;padding:12px 16px;background:#0e1927;border-radius:0 8px 8px 0;color:#dce7f4;line-height:1.6}footer{text-align:center;font-size:12px;margin-top:16px}@media(max-width:720px){.grid{grid-template-columns:1fr}.page{padding:28px 16px}h1{font-size:30px}}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 16px;
+  background: #0b1422;
+  color: white;
+  border: 1px solid #34465e;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+}
