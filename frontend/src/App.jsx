@@ -325,7 +325,14 @@ async function uploadAudio(e) {
               </p>
 
               {/* Tracking CSV Upload */}
-              <h3>Upload Tracking CSV</h3>
+<div className="upload-box">
+  <h3>Upload Tracking CSV</h3>
+  <input
+    type="file"
+    accept=".csv,text/csv"
+    onChange={uploadTracking}
+  />
+</div>
 
 <h3>Upload Delivery Photo</h3>
 

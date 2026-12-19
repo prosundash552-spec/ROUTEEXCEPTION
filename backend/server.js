@@ -160,6 +160,9 @@ app.post('/api/investigate', async (req, res) => {
     const photo = [...evidence]
       .reverse()
       .find(item => item.type === 'delivery_photo');
+      const audio = [...evidence]
+  .reverse()
+  .find(item => item.type === 'driver_audio');
 
     const messages = [];
 
@@ -168,11 +171,12 @@ Investigate this shipment using the supplied evidence.
 
 Shipment: ${shipment.shipmentId || shipment.id || 'Unknown'}
 Status: ${shipment.status || 'Unknown'}
-Customer complaint: ${shipment.customerComplaint || shipment.complaint || 'Not provided'}
+Customer complaint: ${shipment.customerMessage || shipment.customerComplaint || shipment.complaint || 'Not provided'}
 Driver note: ${shipment.driverNote || 'Not provided'}
 Tracking timeline: ${JSON.stringify(shipment.events || [])}
 
 ${photo ? 'A delivery photo is attached. Inspect what is visibly shown.' : 'No delivery photo is available.'}
+${audio ? 'A driver audio recording is attached. Analyse the audio and extract the driver’s actual statement.' : 'No driver audio recording is available.'}
 
 Tasks:
 1. Reconstruct the timeline.
@@ -211,7 +215,33 @@ Return valid JSON only:
         });
       }
     }
+  
+  
+    if (audio) {
+  const audioPath = path.join(evidenceDirectory, audio.filename);
 
+  if (fs.existsSync(audioPath)) {
+    const audioFormat = path.extname(audio.filename)
+      .replace('.', '')
+      .toLowerCase();
+
+    if (!['mp3', 'wav'].includes(audioFormat)) {
+      return res.status(400).json({
+        error: 'Please upload driver audio in MP3 or WAV format.'
+      });
+    }
+
+    const audioData = fs.readFileSync(audioPath).toString('base64');
+
+    messages[0].content.push({
+      type: 'input_audio',
+      input_audio: {
+        data: audioData,
+        format: audioFormat
+      }
+    });
+  }
+} 
     const completion = await nexus.chat.completions.create({
       model: process.env.NEXUS_MODEL || 'gpt-5-nano',
       messages: [
